@@ -1271,6 +1271,12 @@
     "name": "Tangent USG",
     "risk": 7.0
   },
+  "telcoin-mxn": {
+    "first_seen": "2026-11-25",
+    "hype": 0.0,
+    "name": "Telcoin MXN",
+    "risk": 2.3
+  },
   "terrausd": {
     "first_seen": "2026-09-24",
     "hype": 5.0,
