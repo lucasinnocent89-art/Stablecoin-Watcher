@@ -551,6 +551,12 @@
     "name": "Good Game US Dollar",
     "risk": 4.3
   },
+  "grai": {
+    "first_seen": "2026-11-26",
+    "hype": 0.0,
+    "name": "Grai",
+    "risk": 1.0
+  },
   "gusd": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
