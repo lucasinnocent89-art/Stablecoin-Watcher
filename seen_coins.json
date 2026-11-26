@@ -1678,5 +1678,11 @@
     "hype": 0.0,
     "name": "ZARP Stablecoin",
     "risk": 1.0
+  },
+  "zephyr-protocol-stable-dollar": {
+    "first_seen": "2026-11-26",
+    "hype": 0.0,
+    "name": "Zephyr Protocol Stable Dollar",
+    "risk": 2.3
   }
 }
