@@ -917,6 +917,12 @@
     "name": "Noon USN",
     "risk": 6.3
   },
+  "nora-brazil-real": {
+    "first_seen": "2026-11-28",
+    "hype": 0.0,
+    "name": "Nora Brazilian Real Stablecoin",
+    "risk": 3.7
+  },
   "novatti-australian-digital-dollar": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
