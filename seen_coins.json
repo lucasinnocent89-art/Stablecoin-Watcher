@@ -1199,6 +1199,12 @@
     "name": "Sovryn Dollar",
     "risk": 2.0
   },
+  "spark-token": {
+    "first_seen": "2026-11-29",
+    "hype": 0.0,
+    "name": "SPARK Token",
+    "risk": 5.3
+  },
   "sperax-usd": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
