@@ -197,6 +197,12 @@
     "name": "Bread",
     "risk": 4.3
   },
+  "brix-emusd": {
+    "first_seen": "2026-12-03",
+    "hype": 0.0,
+    "name": "Brix emUSD",
+    "risk": 5.3
+  },
   "brl1": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
