@@ -35,6 +35,12 @@
     "name": "AIUSD",
     "risk": 5.3
   },
+  "alchemix-alusdb": {
+    "first_seen": "2026-12-04",
+    "hype": 0.0,
+    "name": "Alchemix alUSDb",
+    "risk": 3.0
+  },
   "alchemix-usd": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
