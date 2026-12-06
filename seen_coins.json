@@ -437,6 +437,12 @@
     "name": "eUSD",
     "risk": 5.3
   },
+  "eusd-27a558b0-8b5b-4225-a614-63539da936f4": {
+    "first_seen": "2026-12-06",
+    "hype": 0.0,
+    "name": "eUSD (OLD)",
+    "risk": 1.0
+  },
   "eusd-new": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
