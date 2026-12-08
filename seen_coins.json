@@ -821,6 +821,12 @@
     "name": "MegaUSD",
     "risk": 5.3
   },
+  "meta-usd": {
+    "first_seen": "2026-12-08",
+    "hype": 0.0,
+    "name": "Meta USD",
+    "risk": 2.0
+  },
   "metal-dollar": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
