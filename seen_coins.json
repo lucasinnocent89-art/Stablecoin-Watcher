@@ -671,6 +671,12 @@
     "name": "Jarvis Synthetic Euro",
     "risk": 1.0
   },
+  "jl-jupusd": {
+    "first_seen": "2026-12-09",
+    "hype": 0.0,
+    "name": "Jupiter Lend JUPUSD",
+    "risk": 3.0
+  },
   "jpy-coin": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
