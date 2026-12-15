@@ -233,6 +233,12 @@
     "name": "Bucket Protocol BUCK Stablecoin",
     "risk": 7.7
   },
+  "byusd": {
+    "first_seen": "2026-12-15",
+    "hype": 0.0,
+    "name": "BYUSD",
+    "risk": 4.3
+  },
   "cad-coin": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
