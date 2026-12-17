@@ -299,6 +299,12 @@
     "name": "Chateau USD",
     "risk": 4.3
   },
+  "chilean-peso": {
+    "first_seen": "2026-12-17",
+    "hype": 0.0,
+    "name": "Chilean Peso",
+    "risk": 1.0
+  },
   "citrea-usd": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
