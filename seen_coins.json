@@ -965,6 +965,12 @@
     "name": "Nora Brazilian Real Stablecoin",
     "risk": 3.7
   },
+  "nova-usd": {
+    "first_seen": "2026-12-20",
+    "hype": 0.0,
+    "name": "Nova USD",
+    "risk": 4.3
+  },
   "novatti-australian-digital-dollar": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
