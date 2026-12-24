@@ -1391,6 +1391,18 @@
     "name": "TrueUSD",
     "risk": 7.3
   },
+  "twin-argt": {
+    "first_seen": "2026-12-24",
+    "hype": 5.0,
+    "name": "Argentine Peso token",
+    "risk": 2.0
+  },
+  "twin-brat": {
+    "first_seen": "2026-12-24",
+    "hype": 5.0,
+    "name": "Brazilian Real token",
+    "risk": 1.0
+  },
   "united-stables": {
     "first_seen": "2026-09-24",
     "hype": 0.0,
